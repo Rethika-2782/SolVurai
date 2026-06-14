@@ -13,7 +13,6 @@ venv/
 .venv/
 
 # Environment files
-.env
 
 # Build files
 dist/
@@ -25,3 +24,4 @@ build/
 backend/.env
 frontend/.env.local
 backend/firebase-service-account.json
+config.bat
